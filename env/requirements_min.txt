@@ -1,0 +1,21 @@
+# --- Arsenal IA: Requisitos Mínimos (Focado em Eficiência/Termux) ---
+
+# Motor de Inferência (GGUF Support)
+llama-cpp-python==0.2.76
+
+# Cérebro e Vetores (RAG)
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+
+# Interface e Visual (Modo Brutal/Terminal)
+rich==13.7.1
+click==8.1.7
+
+# Utilidades e Monitoramento
+loguru==0.7.2
+psutil==5.9.8
+python-dotenv==1.0.1
+
+# Processamento de Dados
+pathlib==1.0.1

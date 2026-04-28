@@ -1,0 +1,28 @@
+# --- Arsenal IA: Requisitos Completos (Localhost de Guerra) ---
+
+# Requisitos Base (Min)
+-r requirements_min.txt
+
+# Interface Web Tática (Dashboard)
+streamlit==1.35.0
+pandas==2.2.2
+watchdog==4.0.1
+
+# Interface de Integração (API Gateway)
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+
+# Processamento Avançado de Documentos
+pypdf==4.2.0
+python-magic==0.4.27
+tqdm==4.66.4
+
+# Otimização e Conversão (Hangar)
+# Requerido para o quantizer.py e loaders avançados
+sentencepiece==0.2.0
+huggingface-hub==0.23.4
+
+# Opcional: Suporte a aceleração GPU (NVIDIA)
+# Descomente a linha abaixo se for instalar em PC com placa de vídeo
+# llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121
